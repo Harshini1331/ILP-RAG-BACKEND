@@ -13,3 +13,4 @@ data/*.faiss
 Thumbs.db
 # dotenv
 .env
+.env.backup
