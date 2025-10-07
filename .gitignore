@@ -1,0 +1,15 @@
+﻿# Virtual environment
+ilp_rag_env/
+# Python caches
+__pycache__/
+*.pyc
+# FAISS / vector store artifacts
+faiss_index.zip
+vector_store.zip
+data/*.faiss
+# Logs, OS files
+*.log
+.DS_Store
+Thumbs.db
+# dotenv
+.env
